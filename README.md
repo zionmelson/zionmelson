@@ -1,11 +1,5 @@
 # taker 🖼️
 
-writing hft code
-
-**pinned work is _extremely_ light -- purpose is to highlight specific skills**
-
-**🚨 unpinned repos/forks may contain AI generated junk code read at ur own risk**
-
 <!--
 **zionmelson/zionmelson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
